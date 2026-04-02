@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+
+# Cursor workspace metadata
+.cursor/
+
+# local secrets
+.env
+
+# sqlite
+*.db
+
+# OS
+Thumbs.db
+.DS_Store
+
